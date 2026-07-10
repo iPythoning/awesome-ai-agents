@@ -1,3 +1,7 @@
+<!-- bmc:front -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:front -->
+
 <!--
 TBD:
 - Add to visual:
@@ -12,7 +16,6 @@ TBD:
 - NexusGPT
 - Brain Soup
 - L2MAC
-
 
 Add to readme list:
 - Codeium
@@ -145,7 +148,6 @@ Browser-based no-code version of AutoGPT
 
 ![Image](https://raw.githubusercontent.com/reworkd/AgentGPT/main/next/public/banner.png)
 
-
 ### Category
 General purpose
 
@@ -185,7 +187,6 @@ General purpose
 ## [AgentPilot](https://github.com/jbexta/AgentPilot)
 Build, manage, and chat with agents in desktop app
 
-
 <details>
 
 ![Image](https://github.com/jbexta/AgentPilot/raw/master/docs/demo.png)
@@ -197,8 +198,6 @@ General purpose
 
 - Integrated into Open Interpreter and MemGPT
 - Group chats feature
-
-
 
 ### Links
 - [GitHub](https://github.com/jbexta/AgentPilot)
@@ -265,7 +264,6 @@ Multi-agent TS platform, similar to AutoGPT
 ### Category
 Multi-agent, Build-your-own
 
-
 ### Description
 - An LLM-powered autonomous agent platform
 - A framework for autonomous agents who can work together to accomplish tasks
@@ -282,7 +280,6 @@ Multi-agent, Build-your-own
 Use command line to edit code in your local repo
 
 <details>
-
 
 ![Image](https://repository-images.githubusercontent.com/638629097/1d3d6251-f8be-4d11-bbb1-4e44b7364b74)
 
@@ -342,7 +339,6 @@ General purpose, Build your own, Multi-agent
 - [Discord](https://discord.gg/pAbnFJrkgZ)
 - [Twitter thread describing the system](https://twitter.com/pyautogen)
 
-
 </details>
 
 ## [AutoGPT](https://agpt.co/?utm_source=awesome-ai-agents)
@@ -387,13 +383,10 @@ General purpose
 - Author: [Significant Gravitas](https://twitter.com/SigGravitas/?utm_source=awesome-ai-agents)
 </details>
 
-
-
 ## [Automata](https://github.com/emrgnt-cmplxty/automata)
 Generate code based on your project context
 
 <details>
-
 
 ![Image](https://github.com/emrgnt-cmplxty/Automata/assets/68796651/61fe3c33-9b7a-4c1b-9726-a77140476b83)
 
@@ -492,16 +485,13 @@ General purpose
 - The system maintains a task list for managing and prioritizing tasks
 - It autonomously creates new tasks based on completed results and reprioritizes the task list accordingly, showcasing the adaptability of AI-powered language models
 
-
 ### Links
 - Paper: [Task-driven Autonomous Agent Utilizing GPT-4, Pinecone, and LangChain for Diverse Applications](https://yoheinakajima.com/task-driven-autonomous-agent-utilizing-gpt-4-pinecone-and-langchain-for-diverse-applications/)
 - [Discord](https://discord.com/invite/TMUw26XUcg)
 - [Founder's Twitter](https://twitter.com/yoheinakajima)
 - [Twitter thread describing the system](https://twitter.com/yoheinakajima/status/1640934493489070080)
 
-
 </details>
-
 
 ## [BabyBeeAGI](https://yoheinakajima.com/babybeeagi-task-management-and-functionality-expansion-on-top-of-babyagi/)
 Task management & functionality BabyAGI expansion
@@ -529,7 +519,6 @@ General purpose, Productivity
 
 </details>
 
-
 ## [BabyCatAGI](https://replit.com/@YoheiNakajima/BabyCatAGI)
 BabyCatAGI is a mod of BabyBeeAGI
 <details>
@@ -549,7 +538,6 @@ General purpose
 	- “Mini-agent” as tool
 	- Search tool combines search, scrape, chunking, and extraction.
 	- Results combined to create summary report
-
 
 <!--
 ### How to use
@@ -588,7 +576,6 @@ General purpose
 	- Query rewrite in web search tool
 	- Saves results
 
-
 ### Links
 - [Tweet](https://twitter.com/yoheinakajima/status/1666313838868992001)
 - [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyDeerAGI.py)
@@ -613,7 +600,6 @@ General purpose
 	- Beta reflection agent
 	- Can read, write, and review its own code
 
-
 ### Links
 - [Tweet](https://twitter.com/yoheinakajima/status/1678443482866933760)
 - [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyElfAGI/main.py)
@@ -621,7 +607,6 @@ General purpose
 - Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
 
 </details>
-
 
 ## [BabyCommandAGI](https://github.com/saten-private/BabyCommandAGI)
 Test what happens when you combine CLI and LLM
@@ -647,10 +632,8 @@ General purpose, Coding
 
 </details>
 
-
 ## [BabyFoxAGI](https://github.com/yoheinakajima/babyagi/tree/main/classic/babyfoxagi)
 Mod of BabyAGI with a new parallel UI panel
-
 
 <details>
 
@@ -673,15 +656,12 @@ General purpose
 	- 🔍 Startup Analyst (example of beefy function call as a skill)
 -  It’s own README
 
-
 ### Links
 - [Author's Twitter](https://twitter.com/yoheinakajima)
 - [Twitter thread describing the system](https://twitter.com/yoheinakajima/status/1697539193768116449)
 - [Replit](https://replit.com/@YoheiNakajima)
 
 </details>
-
-
 
 ## [BambooAI](https://github.com/pgalko/BambooAI)
 Data exploration and analysis for non-programmers
@@ -711,7 +691,6 @@ Data analysis
 
 </details>
 
-
 ## [BeeBot](https://github.com/AutoPackAI/beebot)
 Early-stage project for wide range of tasks
 
@@ -730,7 +709,6 @@ General purpose, Productivity
 - [GitHub](https://github.com/AutoPackAI/beebot)
 - [Tweet](https://twitter.com/Douglas_Schon/status/1681094815021187072?s=20)
 </details>
-
 
 ## [Blinky](https://github.com/seahyinghang8/blinky)
 An open-source AI debugging agent for VSCode
@@ -752,7 +730,6 @@ Coding, Debugging
 - [Discord](https://discord.gg/d3AUNHDb)
 - [GitHub](https://github.com/seahyinghang8/blinky)
 </details>
-
 
 ## [Bloop](https://bloop.ai/)
 AI code search, works for Rust and Typescript
@@ -856,7 +833,6 @@ Productivity
 - Authors: [Cal.com core team](https://github.com/calcom/cal.com/graphs/contributors), [Dexter Storey](https://github.com/dexterstorey), [Ted Spare](https://github.com/tedspare)
 
 </details>
-
 
 ## [CAMEL](https://github.com/camel-ai/camel)
 Architecture for “Mind” Exploration of agents
@@ -1053,7 +1029,6 @@ Coding
    	- Edit in natural language
    	- Generate files from scratch
 
-
 ### Links
 - [Website](https://continue.dev/)
 - [GitHub](https://github.com/continuedev/continue)
@@ -1076,7 +1051,6 @@ Build-your-own, SDK for agents, Multi-agent
 - By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 - Crew AI is a multi-agent framework built on LangChain, aiming to empower engineers to harness the collective power of AI agents. In contrast to traditional automation methods, Crew AI introduces a new approach to collaborative decision-making, enhanced creativity, and solving complex problems.
 - The design philosophy of Crew AI advocates simplicity through modularity. Its main components include agents, tools, tasks, processes, and crews. Each agent is akin to a team member, possessing specific roles, background stories, goals, and memories. Through modular design, we make the intricate world of AI agents accessible, manageable, and more engaging.
-
 
 ### Links
 - [GitHub](https://github.com/joaomdmoura/crewai)
@@ -1115,14 +1089,12 @@ research while maintaining, and even enhancing, key scientific values, such as t
 and while allowing scientist to oversee and direct the process 
 [see also: [living guidelines](https://www.nature.com/articles/d41586-023-03266-1)].
 
-
 ### Links
 - [GitHub](https://github.com/Technion-Kishony-lab/data-to-paper)
 - [arXiv preprint](https://arxiv.org/abs/2404.17605)
 - [Demo video](https://www.youtube.com/watch?v=Nt_460MmM8k)
 
 </details>
-
 
 ## [Databerry](https://www.databerry.ai/)
 (Pivoted to Chaindesk) No-code chatbot building
@@ -1397,7 +1369,6 @@ Build-your-own (agent-builing frameworks and platforms)
 
 </details>
 
-
 ## [Friday](https://github.com/amirrezasalimi/friday/)
 AI developer assistant for Node.js
 
@@ -1516,7 +1487,6 @@ GPT Engineer is an AI agent that generates an entire codebase based on a prompt.
 	- Editing the identity and evolving the main prompt is currently how you make the agent remember things between projects
 	- Each step in steps.py will have its communication history with GPT4 stored in the logs folder, and can be rerun with scripts/rerun_edited_message_logs.py
 
-
 ### Links
 - [Web](https://gptengineer.app)
 - [GitHub](https://github.com/AntonOsika/gpt-engineer)
@@ -1549,7 +1519,6 @@ GOT Migrate easily migrates your codebase from one framework or language to anot
 - Author: [Josh Payne](https://twitter.com/joshpxyne)
 - [Announcement](https://twitter.com/joshpxyne/status/1675254164165910528)
 
-
 </details>
 
 ## [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot)
@@ -1572,9 +1541,7 @@ GPT Pilot is an AI agent that codes the entire app as you oversee the code being
 - [GitHub](https://github.com/Pythagora-io/gpt-pilot)
 - [Discord](https://discord.com/invite/HaqXugmxr9)
 
-
 </details>
-
 
 ## [GPT Researcher](https://github.com/assafelovic/gpt-researcher)
 Agent that researches entire internet on any topic
@@ -1599,7 +1566,6 @@ GPT Researcher is a GPT-based autonomous agent that does online comprehensive re
 - [Discord](https://discord.com/invite/2pFkc83fRq)
 - Author: [Assaf Elovic](https://twitter.com/assaf_elovic)
 
-
 </details>
 
 ## [GPT Runner](https://github.com/nicepkg/gpt-runner)
@@ -1623,7 +1589,6 @@ Research, Science
 - [Website](https://github.com/nicepkg/gpt-runner)
 - Author: [Jinming Yang](https://github.com/2214962083)
 
-
 </details>
 
 ## [GPTSwarm](https://gptswarm.org/)
@@ -1642,15 +1607,12 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
   - It enables the customized and automatic self-organization of agent swarms with self-improvement capabilities.
 - Various human-designed prompt engineering techniques have been proposed to improve problem solvers based on Large Language Models (LLMs), yielding many disparate code bases. We unify these approaches by describing LLM-based agents as computational graphs. Each node implements a function to process multimodal data or query other LLMs. Each edge describes the information flow between operations and agents. Graphs can be recursively combined into larger composite graphs representing hierarchies of inter-agent collaboration. Our novel automatic graph optimizers (1) refine node-level LLM prompts (node optimization) and (2) improve agent orchestration by changing graph connectivity (edge optimization). Experiments demonstrate that our framework can be used to efficiently develop, integrate, and automatically improve diverse LLM agents.
 
-
 ### Links
 - [Web](https://gptswarm.org/)
 - [GitHub](https://github.com/metauto-ai/GPTSwarm)
 - [Founder's X (Twitter)](https://twitter.com/MingchenZhuge)
 
-
 </details>
-
 
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
@@ -1684,7 +1646,6 @@ the design of agents, chains, tools, retrieval functions, and collaborative work
 - [Author's Twitter](https://twitter.com/kreneskyp)
 
 </details>
-
 
 ## [JARVIS](https://github.com/microsoft/JARVIS)
 System that connects LLMs with the ML community
@@ -1720,7 +1681,6 @@ Multi-agent framework for building LLM apps
 General purpose, Build your own
 
 ### Description
-
 
 `Langroid` is an intuitive, lightweight, extensible and principled
 Python framework to easily build LLM-powered applications.
@@ -1844,7 +1804,6 @@ LocalGPT is an open-source initiative that allows you to converse with your docu
 - Both Embeddings as well as LLM will run on GPU. It also has CPU support if you do not have a GPU
 - Built with Langchain
 
-
 ### Links
 
 - [GitHub](https://github.com/PromtEngineer/localGPT)
@@ -1852,7 +1811,6 @@ LocalGPT is an open-source initiative that allows you to converse with your docu
 - [YouTube - LocalGPT: OFFLINE CHAT FOR YOUR FILES [Installation & Code Walkthrough]](https://www.youtube.com/watch?v=MlyoObdIHyo&ab_channel=PromptEngineering)
 
 </details>
-
 
 ## [Loop GPT](https://github.com/farizrahman4u/loopgpt/tree/main)
 Re-implementation of AutoGPT as a Python package
@@ -1905,7 +1863,6 @@ L2MAC is a multi-agent generation framework that, a single input prompt can gene
 - As it generates the output one part at a time, it enables an LLM with a fixed context token limit to be bypassed
 - The paper, peer-reviewed and recently accepted and published at ICLR 2024, introduces L2MAC.
 
-
 ### Links  
 - [GitHub](https://github.com/samholt/l2mac)
 - [Discord](https://discord.gg/z27CxnwdhY)
@@ -1913,7 +1870,6 @@ L2MAC is a multi-agent generation framework that, a single input prompt can gene
 - [Paper - L2MAC: Large Language Model Automatic Computer for Extensive Code Generation](https://arxiv.org/abs/2310.02003)
 
 </details>
-
 
 ## [Maige](https://maige.app)
 Natural-language workflows for your GitHub repo.
@@ -1995,7 +1951,6 @@ Open Source Hybrid AI Search Engine, Instantly Get Accurate Answers from the Int
 
 </details>
 
-
 ## [MemGPT](https://github.com/cpacker/MemGPT)
 Memory management system, providing context to LLM
 
@@ -2041,7 +1996,6 @@ Unlike Copilot, Mentat coordinates edits across multiple locations and files. An
 
 </details>
 
-
 ## [MetaGPT](https://github.com/geekan/MetaGPT)
 Agent framework returning Design, Tasks, or Repo
 
@@ -2060,7 +2014,6 @@ MetaGPT is a multi-agent framework that, given one line requirement, returns PRD
 - It provides the entire process of a software company along with carefully orchestrated SOPs. Code = SOP(Team) is the core philosophy
 - The paper about LLM-based multi-agent work spushes forward the idea of autonomous agents collaborating with each other to do more than one can on its own.
 - MetaGPT incorporates efficient human workflows as a meta programming approach into LLM-based multi-agent collaboration
-
 
 ### Links  
 - [GitHub](https://github.com/geekan/MetaGPT)
@@ -2087,12 +2040,10 @@ General purpose
 - It combines a robust prompt with a minimal set of tools, chain-of-thoughts, and short-term memory with summarization
 - Capable of inner monologue and self-criticism
 
-
 ### Links
 - [GitHub](https://github.com/muellerberndt/mini-agi)
 
 </details>
-
 
 ## [Multiagent Debate](https://github.com/composable-models/llm_multiagent_debate)
 Implementation of a paper on Multiagent Debate
@@ -2110,14 +2061,12 @@ Multiagent Debate is an implementation of the paper "Improving Factuality and Re
 - The authors find that the final answer generated after such a procedure is both more factually accurate and solves reasoning questions more accurately
 - Illustrating the quantitative difference between multiagent debate and single agent generation on different domains in reasoning and factual validity
 
-
 ### Links
 - [GitHub](https://github.com/composable-models/llm_multiagent_debate)
 - [Project page](https://composable-models.github.io/llm_debate/)
 - [Paper](https://arxiv.org/abs/2305.14325)
 
 </details>
-
 
 ## [Multi GPT](https://github.com/rumpfmax/Multi-GPT)
 Experimental multi-agent system
@@ -2226,7 +2175,6 @@ OpenAgents is an Open Platform for Language Agents in the Wild, ChatGPT Plus Rep
 
 </details>
 
-
 ## [OpenAGI](https://github.com/agiresearch/OpenAGI)
 R&D agents platform
 
@@ -2266,12 +2214,10 @@ Coding, general purpose
 -  The OpenDevin project is born out of a desire to replicate, enhance, and innovate beyond the original Devin model.
 -  By engaging the open-source community, we aim to tackle the challenges faced by Code LLMs in practical scenarios, producing works that significantly contribute to the community and pave the way for future advancements.
 
-
 ### Links
 - [GitHub](https://github.com/OpenDevin/OpenDevin)
 
 </details>
-
 
 ## [Open Interpreter](https://openinterpreter.com/)
 Code interpreter that lets LLMs execute code
@@ -2337,7 +2283,6 @@ Private GPT is A tool for private interaction with documents, without a need for
 - Built with LangChain, GPT4All, LlamaCpp, Chroma and SentenceTransformers
 - A test project to validate the feasibility of a fully private solution for question answering using LLMs and Vector embeddings, not production ready
 
-
 ### Links
 - [GitHub](https://github.com/imartinez/privateGPT)
 
@@ -2370,7 +2315,6 @@ Productivity, General purpose
 - [Website](https://prometh.ai)
 - Author: [Vasilije M](https://twitter.com/tricalt)
 </details>
-
 
 ## [React Agent](https://reactagent.io/)
 Open-source React.js Autonomous LLM Agent
@@ -2509,7 +2453,6 @@ Superagent is not a single agent, but a tool that allows creating agents without
 
 </details>
 
-
 ## [SuperAGI](https://superagi.com/)
 Framework to develop and deploy AI agents
 <details>
@@ -2539,7 +2482,6 @@ SuperAGI is an open-source autonomous AI framework to enable development and dep
 	- Concurrent Agents
 	- Resource Manager
 
-
 ### Links
 - [YouTube](https://www.youtube.com/@_superagi)
 - [Discord](https://discord.com/invite/dXbRe5BHJC)
@@ -2548,7 +2490,6 @@ SuperAGI is an open-source autonomous AI framework to enable development and dep
 - Author: [Ishaan Bhola](https://twitter.com/ishaanbhola)
 
 </details>
-
 
 ## [Suspicion Agent](https://github.com/CR-Gjx/Suspicion-Agent)
 Paper on imperfect information games
@@ -2564,7 +2505,6 @@ General purpose
 - Playing Imperfect Information Games with Theory of Mind Aware GPT-4
 - The paper delves into the applicability of GPT-4's learned knowledge for imperfect information games
 
-
 ### Links
 - [GitHub](https://github.com/CR-Gjx/Suspicion-Agent)
 - [Paper](https://arxiv.org/abs/2309.17277)
@@ -2572,7 +2512,6 @@ General purpose
 - [Game data replay](https://huggingface.co/spaces/cr7-gjx/Suspicion-Agent-Data-Visualization)
 
 </details>
-
 
 ## [SWE Agent](https://github.com/princeton-nlp/SWE-agent)
 Open-source Devin alternative
@@ -2601,7 +2540,6 @@ Coding, general purpose
 - Any code the agent writes goes through a syntax check (linter) before being submitted. If the syntax is incorrect, the agent gets feedback and is forced to redo the code.
 - The agent can only read 100 lines of code at a time, rather than the entire file. This makes it easier for the language model to understand the code.
 
-
 ### Links
 - [GitHub](https://github.com/princeton-nlp/SWE-agent)
 - [Web](https://swe-agent.com/)
@@ -2609,7 +2547,6 @@ Coding, general purpose
 - [Discord](https://discord.com/invite/AVEFbBn2rH)
 
 </details>
-
 
 ## [Sweep](https://sweep.dev/)
 Github assistant that fixes issues & writes code
@@ -2633,7 +2570,6 @@ Sweep is a Github assistant the helps fix small bugs and implement small feature
 - [Interview: Sweep founders share learnings from building an AI coding assistant](https://e2b.dev/blog/sweep-founders-share-learnings-from-building-an-ai-coding-assistant)
 - [Tricks for prompting Sweep](https://sweep-ai.notion.site/Tricks-for-prompting-Sweep-3124d090f42e42a6a53618eaa88cdbf1)
 
-
 </details>
 
 ## [Taxy AI](https://github.com/TaxyAI/browser-extension)
@@ -2651,8 +2587,6 @@ General purpose, Productivity
 - Currently it allows you to define ad-hoc instructions
 - In the future it will also support saved and scheduled workflows
 - Currently in an early stage with a waitlist
-
-
 
 ### Links
 - [GitHub](https://github.com/TaxyAI/browser-extension)
@@ -2755,7 +2689,6 @@ General purpose
 	- 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement
 - Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning
 
-
 ### Links
 - [GitHub](https://github.com/MineDojo/Voyager)
 - [Paper - Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291)
@@ -2787,6 +2720,10 @@ Blockchain, Coding, Generating apps, Smart contract
 - [Founder's LinkedIn](https://www.linkedin.com/in/markeljan/)
 
 </details>
+
+<!-- bmc:middle -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:middle -->
 
 ## [“Westworld” simulation](https://theolvs.github.io/westworld/)
 A multi-agent environment simulation library
@@ -2999,7 +2936,6 @@ General purpose
 - In early stage
 - "We’re building a machine learning model that can interact with everything on your computer."
 
-
 ### Links
 - [Twitter](https://www.adept.ai/?utm_source=awesome-ai-agents)
 - [Linkedin](https://www.linkedin.com/company/adeptai/?utm_source=awesome-ai-agents)
@@ -3025,7 +2961,6 @@ Data analysis, Science, Monitoring, General purpose, Business intelligence, Supp
   - Scientific Knowledge Agent
   - Patent Analysis Agent
 
-
 ### Links
 - [Web](https://www.agents.inc/)
 - [X (Twitter)](https://x.com/agentsdotinc)
@@ -3050,7 +2985,6 @@ General purpose, Productivity
 AgentScale is your very own personal assistant, email writer, calendar scheduler, and internet surfer
 - AgentScale is your very own AI personal assistant
 
-
 ### Links
 - [Web](https://agentscale.ai/)
 - [X ](https://twitter.com/agentscale)
@@ -3058,7 +2992,6 @@ AgentScale is your very own personal assistant, email writer, calendar scheduler
 - Founder's web: [Jet New](https://jetnew.io/)
 
 </details>
-
 
 ## [Aide by Codestory](https://codestory.ai/)
 AI code interpreter, AI-powered mod of VSCode
@@ -3074,7 +3007,6 @@ Coding
 - Still in early stage, new features coming soon
 - Now available for JS/TS
 - Can the codebase, identify the root cause, make the fix and auto-generate tests to evaluate whether the bug was resolved
-
 
 ### Links
 - [Web](https://codestory.ai/)
@@ -3105,7 +3037,6 @@ Build-your-own, Productivity
 - Founder's X account: [b4rtaz](https://twitter.com/b4rtaz)
 
 </details>
-
 
 ## [Airkit.ai](https://www.airkit.ai)
 Platform for building, testing, deploying Agents
@@ -3156,7 +3087,6 @@ Coding, General purpose
 
 </details>
 
-
 ## [Aomni](https://www.aomni.com/?utm_source=awesome-ai-agents)
 AI agent designed for business intelligence
 
@@ -3182,7 +3112,6 @@ Business intelligence
 
 ## [APIDNA](https://apidna.ai/)
 Multiple AI Agents for the integration of APIs.
-
 
 <details>
 
@@ -3219,7 +3148,6 @@ Multi-agent, Build-your-own
 - They have unique faces, names, memories & skills, and they continuously improve once they are employed, molding to each company's needs
 - The first Artisan, Ava, automates the entire outbound sales process and can be set up with a 10-minute conversation. Ava creates TCPs, prospects with her database of over 270,000,000 contacts, crafts & sends highly bespoke email sequences, and books meetings into your calendar. And, you can manage all features & settings by talking to Ava via Slack.
 
-
 ### Links
 - [GitHub](https://github.com/Artisan-AI)
 - [X ](https://twitter.com/GetArtisanAI)
@@ -3246,14 +3174,11 @@ Productivity, Research, General purpose
 - You can use the internet as a data source, create your own library, or do both.
 - You can also use Pandi in creative mode for writing or coding.
 
-
 ### Links
 - [Web](https://askpandi.com/ask)
 - [X (Twitter)](https://twitter.com/ask_pandi)
 
-
 </details>
-
 
 ## [AskToSell](https://asktosell.com/)
 Meet autonomous AI sales agents that close deals
@@ -3400,7 +3325,6 @@ By building BLACKBOX.AI, our goal is to:
 
 2. Accelerate the growth in software engineers around the world and 10X the number of engineers from ~100M to 1B
 
-
 ### Links
 - [Web](https://www.blackbox.ai/)
 - [Blackbox AI Code Interpreter](https://www.runcode.ai/)
@@ -3416,7 +3340,6 @@ Written about Blackbox:
 
 </details>
 
-
 ## [Blobr](https://www.blobr.io/)
 AI business assistant connected to all your tools
 
@@ -3431,7 +3354,6 @@ Data analysis, Productivity, Marketig, Sales, Business intelligence
 - Blobr is an AI assistant making sense of your business data stored in all your siloed SaaS. Reveal insights, understand variations and customer patterns without technical effort.
 - Blobr helps Sales Ops, Marketing Ops and growth people to make better decisions.
 - Blobr adds an intelligence layer connected to all your SaaS (Hubspot, Google Analytics, Stripe, etc.).
-
 
 ### Links
 - [Web](https://www.blobr.io/)
@@ -3494,7 +3416,6 @@ Coding
 
 </details>
 
-
 ## [Butternut AI](https://butternut.ai/)
 Build fully-functioning, ready-to-launch website
 
@@ -3517,7 +3438,6 @@ A tool for creating a fully-functioning, ready-to-launch website in 20 seconds
 ### Links
 - [Web](https://butternut.ai/)
 
-
 </details>
 
 ## [B2 AI](https://www.b2.work/)
@@ -3538,7 +3458,6 @@ Personal assistant, Business intelligence, Productivity, Data analysis
 ### Links
 - [Web](https://www.b2.work/)
 - [Founder's X - Ethan](https://twitter.com/amazng_wanderer)
-
 
 </details>
 
@@ -3567,7 +3486,6 @@ Data analysis, Content creation, Productivity, Research, Marketig, Sales, Busine
 ✔️ Create a Custom AI-powered Knowledge Base
 🔜 Zapier, Notion, ZenDesk, Hubspot, Trello, Monday.com, Slack, Gmail & Google Doc. support."
 
-
 ### Links
 - [Web](https://chathelp.ai/)
 - [X (Twitter)](https://twitter.com/ChatHelpAI)
@@ -3591,7 +3509,6 @@ Personal assistant
 Claros is an AI personal shopper that finds you interesting products, and learns your taste over time
 - AI Shopping Assistants for Ecom + Everyone
 - Claros is an AI personal shopper that finds you cool and interesting products. It can also learn your taste over time to give you the best results possible
-
 
 ### Links
 - [Web](https://www.claros.so/)
@@ -3643,7 +3560,6 @@ Coding, Multi-agent, GitHub
   
 </details>
 
-
 ## [Codegen](https://www.codegen.com/)
 Solve tickets, write tests, level up your workflow
 
@@ -3658,8 +3574,6 @@ Coding
 Codegen is an agent that allows automatically solve tickets, write tests and level up user's development workflow with the power of GPT-4.
 - Use-case: Coding, debugging, code migration etc.
 - Models used: GPT-4
-
-
 
 ### Links
 - [Web](https://www.codegen.com/)
@@ -3708,14 +3622,12 @@ Coding
 	-  Gives you the code explanation
 - It is free
 
-
 ### Links
 - [Twitter](https://twitter.com/CodiumAI)
 - [LinkedIn](https://www.linkedin.com/company/codiumai)
 - [YouTube](https://www.youtube.com/@Codium-AI)
 - [Discord](https://discord.com/invite/SgSxuQ65GF)
 - [GitHub](https://github.com/Codium-ai)
-
 
 </details>
 
@@ -3739,7 +3651,6 @@ Coding
 - CTO: [Beier Cai](https://www.linkedin.com/in/beiercai)
 
 </details>
-
 
 ## [Cognosys](https://cognosys.ai)
 Web-based version of AutoGPT or BabyAGI
@@ -3779,8 +3690,6 @@ Coding
 
 </details>
 
-
-
 ## [Cursor](https://www.cursor.so/)
 AI-powered Code Editor with VSCode-like UI
 
@@ -3811,11 +3720,9 @@ Interact with any UI, website or API
 ### Category
 General purpose, Productivity
 
-
 ### Description
 Cykel is an AI co-pilot model that can interact with any UI, website or API in response to natural language commands
 - Use-case: General purpose, Personal assistant (helping with daily tasks)
-
 
 ### Links
 - [Web](https://www.cykel.ai/)
@@ -3835,20 +3742,17 @@ The first AI software engineer
 ### Category
 General purpose, Coding
 
-
 ### Description
 Devin is in early phase now, but according to demo, it has the following capabilities:
 - Can learn how to use unfamiliar technologies.
 - Can build and deploy apps end to end.
 - Can autonomously find and fix bugs in codebases.
 
-
 ### Links
 - [Blog post](https://www.cognition-labs.com/introducing-devin)
 - [X (Twitter)](https://twitter.com/cognition_labs)
   
 </details>
-
 
 ## [Diagram](https://diagram.com/)
 AI design tools for everyone, acquired by Figma
@@ -3902,7 +3806,6 @@ GitHub repo AI teammate helping also with docs
 ### Category
 Coding, Productivity
 
-
 ### Description
 - Dosu is an AI teammate that lives in your github repo, helping you respond to issues, triage bugs, and build better documentation.
 - Dosu responds to issues within minutes in the user's native language.
@@ -3915,7 +3818,6 @@ Coding, Productivity
 - [LinkedIn](https://www.linkedin.com/company/dosu-ai/)
 - [Founder's LinkedIn - Devin Stein](https://www.linkedin.com/in/devstein/)
 - [Founder's GitHub - Devin Stein](https://github.com/devstein)
-
 
 </details>
 
@@ -4007,7 +3909,6 @@ Coding
 - demo: https://encode.software/demo
 </details>
 
-
 ## [Factory](https://www.factory.ai/)
 Coding Droids for building software end-to-end
 
@@ -4071,7 +3972,6 @@ With an intuitive UI/UX and rapid API deployment, FineTuner.ai simplifies AI dev
 - Authentication to the Fine-Tuner API is performed via HTTP Bearer Authentication
 - Front end: Bubble
 
-
 ### Links
 - [Twitter](https://twitter.com/finetuner_ai)
 - [Step-by-step guide](https://fine-tuner.ai/resources?res=1682544317646x963647349155168300)
@@ -4091,7 +3991,6 @@ Build-your-own
 ### Description
 - Building and managing LLM powered applications
 - A cloud-based platform-as-a-service that allows developers to build smart agents that couple LLMs with back-end logic to interface to data, systems, and tools
-
 
 ### Links
 - [GitHub](https://github.com/fixie-ai)
@@ -4220,7 +4119,6 @@ GoCharlie is a multimodal content creation autonomous agent.
 
 </details>
 
-
 ## [Graphlit](https://www.graphlit.com/)
 API-first data platform for building apps with AI
 
@@ -4276,7 +4174,6 @@ with AI
 ### Category
 Productivity, data analysis, general purpose, marketing, legal, sales, HR, finance, education
 
-
 ### Description
 - (Previously called AgentHub)
 - A platform to build and host LLM powered automations
@@ -4318,7 +4215,6 @@ Productivity
 - [Twitter](https://twitter.com/HeightsPlatform)
 
 </details>
-
 
 ## [Hex Magic](https://hex.tech/product/magic-ai/)
 AI tools for doing amazing things with data
@@ -4375,7 +4271,6 @@ Productivity, Daily life, Build-your-own (agent-builing frameworks and platforms
 - iMean is the first public product that automates browser task end to end deterministically.
 - Unlike existing solutions that either stuck at middle steps or output only text instructions, iMean can automate the task for you and get you real results.
 
-
 ### Links
 - [Web](https://www.imean.ai/)
 - [X (Twitter)](https://twitter.com/iMeanAI)
@@ -4422,7 +4317,6 @@ Coding, Build-your-own
 - Facilitates coding assistance and conversational capabilities through predefined agents, along with the option to design custom agents, all within a keyboard and mouse-friendly terminal interface.
 - Provides secure execution environments for agents through Docker containers, allowing for safe and private operations, along with an integrated developer console for debugging and introspection.
 
-
 ### Links
 - [GitHub](https://github.com/blob42/Instrukt)
 
@@ -4446,7 +4340,6 @@ Build-your-own (agent-builing frameworks and platforms), Multi-agent
 - Deploy agents where your team is: Zendesk, Slack, Discord, etc.
 - Cooperative AI Teams: your agents can collaborate with each other as a team to complete complex workflows
 
-
 ### Links
 - [Web](https://invictai.io/)
 - [GitHub](https://github.com/Invicta-AI)
@@ -4454,7 +4347,6 @@ Build-your-own (agent-builing frameworks and platforms), Multi-agent
 - [LinkedIn](https://www.linkedin.com/company/invicta-ai/)
 
 </details>
-
 
 ## [Julius](https://julius.ai/)
 AI data processing, analysis, and visualization
@@ -4616,7 +4508,6 @@ Productivity
   
 </details>
 
-
 ## [Lindy](https://www.lindy.ai/)
 AI assistant that can help with daily tasks
 
@@ -4659,7 +4550,6 @@ General purpose, Business intelligence, Productivity, Content creation
 - Have AI automatically label your incoming emails into categories you choose. Get things done!
 - Collect public information about a person and the company they work for, so that you can be ready when you meet them.
 
-
 ### Links
 - [Web](https://lutra.ai/)
 - [LinkedIn](https://www.linkedin.com/company/lutra-ai/)
@@ -4681,7 +4571,6 @@ Coding, Content creation, Productivity, Build-your-own (agent-builing frameworks
 
 ### Description
 - Magic Loops are the fastest way to automate (almost) anything. By combining generative AI with code, we make it easy for anyone (yes, even non-programmers!) to setup repeatable tasks and automated workflows.
-
 
 ### Links
 - [Web](https://magicloops.dev/)
@@ -4717,7 +4606,6 @@ Coding, Productivity, Generating apps, Design, Content creation
 - [Founder's X: David Ma](https://twitter.com/realdavidma)
 - [GitHub](https://github.com/makedraft)
 
-
 </details>
 
 ## [Manaflow](https://manaflow.ai/)
@@ -4740,7 +4628,6 @@ Productivity, Coding, Workflow automation
 - [LinkedIn](https://www.linkedin.com/company/manaflow-ai/)
 - [YCombinator](https://www.ycombinator.com/companies/manaflow)
 
-
 </details>
 
 ## [Minion AI](https://minion.ai/)
@@ -4755,12 +4642,10 @@ General purpose
 ### Description
 By creator of GitHub Copilot, in waitlist stage
 
-
 ### Links
 - [Twitter](https://twitter.com/ai_minion)
 - Author: [Alex Graveley](https://twitter.com/alexgraveley)
 </details>
-
 
 ## [MultiOn](https://multion.ai/)
 Book a flight or order a burger with MultiOn
@@ -4816,7 +4701,6 @@ Coding
 
 </details>
 
-
 ## [Naut](https://www.naut.ai/)
 Build your own agents. In early stage
 <details>
@@ -4829,11 +4713,9 @@ Build-your-own, Multi-agent
 ### Description
 "Build your team of AI agents that work for you.  Early access now live. Join waitlist."
 
-
 ### Links
 - [Twitter](https://twitter.com/naut_ai)
 </details>
-
 
 ## [NexusGPT](https://gpt.nexus/)
 Build AI agents in minutes, without coding
@@ -4851,7 +4733,6 @@ Technical challenges of building AI products, Business/marketing challenges of b
 - You can also add custom knowledge (from pdf, pptx, docx, website, notion, etc.) and add it as well to your own agent to make it relevant for your own use case and business.
 - Finally, once you want to deploy your agent, you can do it simply directly on your website, WhatsApp, Slack, Teams, etc. in one click."
 
-
 ### Links
 - [Web](https://gpt.nexus/)
 - [X (Twitter)](https://twitter.com/nexus_gpt)
@@ -4859,18 +4740,15 @@ Technical challenges of building AI products, Business/marketing challenges of b
 
 </details>
 
-
 ## [Otherside's AI Assistant - Hyperwrite](https://www.hyperwriteai.com/)
 Chrome extension - general purpose AI agent
 
 <details>
 
-
 ![image](https://assets-global.website-files.com/63fcd79d410b22ddf397e1b8/654272554402410a71c84ab9_6405c1cabdf9c69f05b1080e_otherside_logo_symbol.webp)
 
 ### Category
 Productivity, General purpose
-
 
 ### Description
 - Hyperwrite is a chrome app that can take control of your browser and complete high level tasks for you.
@@ -5006,7 +4884,6 @@ General purpose, Personal assistant, Business intelligence, Productivity
 - We also support URLs that require authentication, such as Google Workspace Apps.
 - Itemize your team-specific rules, guidelines, and templates.
 
-
 ### Links
 - [Web](https://q-bot.suchica.com/)
 - [GitHub](https://github.com/hiroshinishio)
@@ -5016,7 +4893,6 @@ General purpose, Personal assistant, Business intelligence, Productivity
 - [Founder's LinkedIn](https://www.linkedin.com/in/hiroshi-nishio-084595216/)
 - [Founder's X](https://twitter.com/hnishio0105)
 </details>
-
 
 ## [Questflow](https://questflow.ai)
 Marketplace for autonomous AI workers with no-code
@@ -5081,8 +4957,6 @@ Content creation, Productivity, Research, Build-your-own (agent-builing framewor
 - With Relevance, you will have the home of the AI Workforce with a single platform to create your Tools, equip them to Agents and deploy it to your organisation as a Multi-Agent System (MAS).
 - Relevance supports OpenAI, Anthropic, Cohere, PaLM, and more.
 
-
-
 ### Links
 - [Web](https://relevanceai.com/)
 - [GitHub](https://github.com/RelevanceAI)
@@ -5113,7 +4987,6 @@ Productivity, Content creation
 - [Twitter](https://twitter.com/saga_hq)
 - [Slack](https://sagacommunity.slack.com/join/shared_invite/zt-13m3lrrdt-1x6~l6sLuR8CX~4c3fWwHA#/shared-invite/email)
 - [Discord](https://discord.com/invite/cgz2mUEq7P)
-
 
 </details>
 
@@ -5228,7 +5101,6 @@ Coding, Data analysis
 - Full support for graphs, pivots and filters in addition to textual answers.
 - Enable your customers to extract more value from the data already on their dashboard with meaningful answers to high-level questions.
 
-
 ### Links
 - [Twitter](https://twitter.com/getluminal/)
 - [Linkedin](https://www.linkedin.com/company/74930600/)
@@ -5251,7 +5123,6 @@ Coding, Data analysis
 - Allows users to generate beautiful visualizations, followup question and refine requirements
 - "ChatGPT for Data Analysis"
 - A Data Analyst the never sleeps and always available(A chat away)
-
 
 ### Links
 - [Web](https://talktodata.ai/)
@@ -5277,15 +5148,12 @@ Build-your-own, General purpose, Productivity
 - Custom AI Agents: Craft AI agents with custom commands, tools, and knowledge to automate tasks
 - Engage with projects and documents through a dynamic AI Chat Assistant, providing media Q&A and contextual support.
 
-
-
 ### Links
 - [Web](https://taskade.com/)
 - [Twitter](https://twitter.com/taskade)
 - [Linkedin](https://www.linkedin.com/company/taskade/)
 - Team Twitter profiles: [John Xie](https://twitter.com/johnxie)
 </details>
-
 
 ## [ThinkChain AI](https://www.thinkchain.ai/)
 Financial AI agent platform
@@ -5349,7 +5217,6 @@ Coding
 - Use-cases: Coding, debugging, code migration etc.
 - Tusk is a [Y-combinator company](https://www.ycombinator.com/companies/tusk)
 
-
 ### Links
 - [Web](https://usetusk.ai/)
 - [GitHub](https://github.com/apps/use-tusk)
@@ -5381,7 +5248,6 @@ Productivity, Build-your-own (agent-builing frameworks and platforms), Sales, Ge
 
 </details>
 
-
 ## [v0 by Vercel](https://v0.dev/)
 Get React code based on Shadcn UI & Tailwind CSS
 
@@ -5398,7 +5264,6 @@ v0 is a generative user interface system by Vercel Labs powered by AI. It genera
 - v0 generates custom components on the fly that you can copy and paste into your existing codebase
 - Built on NextJS App Router
 - AI by the Vercel `ai` SDK
-
 
 ### Links
 - [Web](https://v0.dev/)
@@ -5423,11 +5288,9 @@ Wispy is a web-browsing AI assistant that can summarize content, compose content
 - Chat-based AI like Llama and GPT-4 are not the only ways to incorporate AI into your life
 - With Wispy, go beyond chatbots with a browser-native AI companion that makes your browsing more delightful, productive, and streamlined!
 
-
 ### Links
 - [Web](https://wispy.technicalmagic.ai/)
 - [Chrome extension](https://chrome.google.com/webstore/detail/wispy-your-personalized-a/nbljfchpacfegmmmajcneihieeglpofc)
-
 
 </details>
 
@@ -5478,7 +5341,6 @@ Science, Productivity, Business intelligence
 - WorkHub empowers users with versatile conversational bots and tools that provide insights, knowledge, and data-driven actions.
 - With seamless integration capabilities, Workhub can be connected to any database and applications, ensuring comprehensive access to information."
 
-
 ### Links
 - [Web](https://workhub.ai/)
 - [LinkedIn](https://www.linkedin.com/company/workhub-official/)
@@ -5510,8 +5372,6 @@ Build-your-own, Productivity, General purpose
 - [Web](https://zapier.com/central)
   
 </details>
-
-
 
 ## :eight_pointed_black_star: AI apps & agents with sandbox integration or native support
 
@@ -5567,8 +5427,6 @@ We are open-source and you can get started with E2B [here](https://e2b.dev/docs?
 </a>
 -->
 
-
-
 <!-- More agents to add in the future
 
 - GPTeam https://twitter.com/itstimconnors/status/1672278464362336256
@@ -5586,10 +5444,8 @@ We are open-source and you can get started with E2B [here](https://e2b.dev/docs?
 
 - WinGPT - AI assistant for Windows https://news.ycombinator.com/item?id=36472854
 
-
-
 -->
 
-## Support
-
-[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
+<!-- bmc:end -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:end -->
